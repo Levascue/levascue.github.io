@@ -1,1 +1,1 @@
-# levascue.github.io
+Zamčený web. Obsah je zašifrovaný heslem.

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>K-Pop Legacy</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1e1130">
+<link rel="icon" href="ikona.png">
+<link rel="stylesheet" href="zamek.css">
+</head>
+<body>
+<main id="zamek">
+  <h1><span>K-Pop</span>Legacy</h1>
+  <section id="predat" hidden>
+    <h2>Spojit s druhým zařízením</h2>
+    <p>Otevře se nainstalovaná hra a přinese si uložené firmy. Heslo k tomu nepotřebuješ.</p>
+    <a class="tl" id="doHry" href="#">Otevřít ve hře</a>
+  </section>
+  <form id="heslo" hidden>
+    <label for="h">Stránka je zamčená. Zadej heslo.</label>
+    <input type="text" name="username" value="K-Pop Legacy" autocomplete="username" hidden>
+    <div class="pole"><input id="h" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required><button type="button" id="ukaz" aria-pressed="false">Ukázat</button></div>
+    <label class="zap"><input type="checkbox" id="pamatuj" checked> Zapamatovat na tomhle zařízení</label>
+    <button class="tl" id="odemkni">Odemknout</button>
+    <p id="stav" role="status"></p>
+  </form>
+  <noscript><p>Stránka potřebuje zapnutý JavaScript.</p></noscript>
+</main>
+<script src="zamek.js"></script>
+</body>
+</html>
