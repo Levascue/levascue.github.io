@@ -1,9 +1,9 @@
 {
- "verze": "1.1.1",
- "co": "Obraz se při přibližování netřese, výlohy a zrcadla jsou v klidu. Do skupiny jde přibrat nového člena, i po debutu.",
+ "verze": "1.2.0",
+ "co": "Nová hudba bez umělých hlasů: sólové nástroje, rytmy od skutečných bubeníků a každý z 25 žánrů zní po svém.",
  "android": "https://levascue.github.io/k-pop-legacy/",
  "mb": {
-  "windows": 200,
-  "android": 92
+  "windows": 256,
+  "android": 149
  }
 }
